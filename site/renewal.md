@@ -1,6 +1,6 @@
 ---
 description: >-
-  Renew Veora4K on the official site: current prices and a quick check before
+  Renew Velora4K on the official site: current prices and a quick check before
   paying.
 ---
 
@@ -20,4 +20,4 @@ Before paying, check:
 * You chose at least as many connections as before
 * Nobody asked you to pay a personal account or wallet
 
-Questions: [Veora4K support](https://velora4k.com/iptv-support/). Setup after renewal: [installation guide](https://velora4k.com/how-to-install-iptv/).
+Questions: [Velora4K support](https://velora4k.com/iptv-support/). Setup after renewal: [installation guide](https://velora4k.com/how-to-install-iptv/).

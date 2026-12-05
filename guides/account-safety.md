@@ -1,5 +1,5 @@
 ---
-description: How to keep your Veora4K login, playlist link and payment details private.
+description: How to keep your Velora4K login, playlist link and payment details private.
 ---
 
 # Account Safety
@@ -21,4 +21,4 @@ Pay only on [velora4k.com](https://velora4k.com/). Ignore anyone who offers a "d
 
 ### If your login leaked
 
-Contact [Veora4K support](https://velora4k.com/iptv-support/) and ask for new credentials.
+Contact [Velora4K support](https://velora4k.com/iptv-support/) and ask for new credentials.

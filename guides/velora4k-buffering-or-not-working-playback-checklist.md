@@ -1,10 +1,10 @@
 ---
 description: >-
-  Fix Veora4K buffering, freezing or login errors with a one-change-at-a-time
+  Fix Velora4K buffering, freezing or login errors with a one-change-at-a-time
   checklist before contacting support.
 ---
 
-# Veora4K Buffering or Not Working? Playback Checklist
+# Velora4K Buffering or Not Working? Playback Checklist
 
 Most playback problems come from the home network or the device, not the service. Change one thing at a time so you know what fixed it.
 
@@ -41,4 +41,4 @@ More detail is in our full article: [IPTV buffering: causes and fixes](https://v
 
 ### Contacting support
 
-Tell [Veora4K support](https://velora4k.com/iptv-support/) your device, player, the channel, the time it happened and what you already tried. Never send your password in a public post.
+Tell [Velora4K support](https://velora4k.com/iptv-support/) your device, player, the channel, the time it happened and what you already tried. Never send your password in a public post.

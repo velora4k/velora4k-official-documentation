@@ -1,10 +1,10 @@
 ---
 description: >-
-  What to do when the Veora4K TV guide (EPG) is empty, late or showing the wrong
-  programmes.
+  What to do when the Velora4K TV guide (EPG) is empty, late or showing the
+  wrong programmes.
 ---
 
-# Veora4K EPG Not Loading? TV Guide Checklist
+# Velora4K EPG Not Loading? TV Guide Checklist
 
 The EPG is the programme guide that shows what is on now and next. When it is empty or wrong, the channels usually still work; only the guide data is missing.
 

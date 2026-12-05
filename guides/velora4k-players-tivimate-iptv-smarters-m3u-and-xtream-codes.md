@@ -1,12 +1,12 @@
 ---
 description: >-
-  Which player to use with Veora4K and how M3U links and Xtream Codes logins
+  Which player to use with Velora4K and how M3U links and Xtream Codes logins
   differ.
 ---
 
-# Veora4K Players: TiviMate, IPTV Smarters, M3U and Xtream Codes
+# Velora4K Players: TiviMate, IPTV Smarters, M3U and Xtream Codes
 
-Veora4K works with standard IPTV players. You choose the app; we provide the login.
+Velora4K works with standard IPTV players. You choose the app; we provide the login.
 
 ### Popular players
 

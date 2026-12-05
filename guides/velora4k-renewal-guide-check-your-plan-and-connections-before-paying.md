@@ -1,10 +1,10 @@
 ---
 description: >-
-  Renew Veora4K safely: confirm the official site, the right plan length and the
-  number of connections before you pay.
+  Renew Velora4K safely: confirm the official site, the right plan length and
+  the number of connections before you pay.
 ---
 
-# Veora4K Renewal Guide: Check Your Plan and Connections Before Paying
+# Velora4K Renewal Guide: Check Your Plan and Connections Before Paying
 
 Renewing should take two minutes. Most problems come from paying on the wrong site or choosing a plan with fewer screens than before.
 
@@ -30,4 +30,4 @@ Renewal usually keeps your existing login. If you receive new details, update th
 * A "renewal" link from a domain that is not velora4k.com.
 * A price far below the official page.
 
-In any of these cases, stop and contact [Veora4K support](https://velora4k.com/iptv-support/).
+In any of these cases, stop and contact [Velora4K support](https://velora4k.com/iptv-support/).

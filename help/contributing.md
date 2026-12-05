@@ -1,12 +1,12 @@
 ---
-description: How to suggest corrections to the Veora4K documentation.
+description: How to suggest corrections to the Velora4K documentation.
 ---
 
 # CONTRIBUTING
 
 ### Suggesting a correction
 
-Found an outdated price, a broken link or a step that no longer matches your device? Tell us through [Veora4K support](https://velora4k.com/iptv-support/) with:
+Found an outdated price, a broken link or a step that no longer matches your device? Tell us through [Velora4K support](https://velora4k.com/iptv-support/) with:
 
 * The page title
 * What is wrong
@@ -20,4 +20,4 @@ Found an outdated price, a broken link or a step that no longer matches your dev
 
 ### Review
 
-The Veora4K team checks every suggestion before it is published.
+The Velora4K team checks every suggestion before it is published.

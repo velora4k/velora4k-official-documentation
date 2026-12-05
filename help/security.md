@@ -1,6 +1,6 @@
 ---
 description: >-
-  How to report security issues, fake Veora4K sites or suspicious payment
+  How to report security issues, fake Velora4K sites or suspicious payment
   requests.
 ---
 
@@ -8,9 +8,9 @@ description: >-
 
 ### Reporting a problem
 
-Report any of the following to [Veora4K support](https://velora4k.com/iptv-support/):
+Report any of the following to [Velora4K support](https://velora4k.com/iptv-support/):
 
-* A website copying Veora4K that is not velora4k.com
+* A website copying Velora4K that is not velora4k.com
 * A message asking you to pay a personal account or crypto wallet
 * A leaked login or playlist link
 * A broken or insecure page on our site

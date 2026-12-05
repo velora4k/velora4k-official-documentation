@@ -1,14 +1,14 @@
 ---
 description: >-
-  Landing page for Veora4K IPTV: 25,000+ channels, plans from $29.99, free
+  Landing page for Velora4K IPTV: 25,000+ channels, plans from $29.99, free
   24-hour trial and links to every guide.
 ---
 
-# Veora4K Home: Official IPTV Service, Plans and Free Trial
+# Velora4K Home: Official IPTV Service, Plans and Free Trial
 
-### Veora4K IPTV
+### Velora4K IPTV
 
-Veora4K is an IPTV service with **25,000+ live channels** and **150,000+ movies and series**, in 4K, FHD and HD. Official website: [velora4k.com](https://velora4k.com/).
+Velora4K is an IPTV service with **25,000+ live channels** and **150,000+ movies and series**, in 4K, FHD and HD. Official website: [velora4k.com](https://velora4k.com/).
 
 ### Get started
 

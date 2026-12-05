@@ -1,12 +1,12 @@
 ---
 description: >-
-  Install Veora4K on Firestick, Android TV, Samsung and LG Smart TVs, Apple TV,
+  Install Velora4K on Firestick, Android TV, Samsung and LG Smart TVs, Apple TV,
   Roku alternatives and phones.
 ---
 
-# Veora4K Setup Guide: Firestick, Smart TV, Android and Apple TV
+# Velora4K Setup Guide: Firestick, Smart TV, Android and Apple TV
 
-Installing Veora4K has two parts: installing a player app, then logging in with the details we send you. The full illustrated steps are on the [official installation page](https://velora4k.com/how-to-install-iptv/). This page tells you which route fits your device.
+Installing Velora4K has two parts: installing a player app, then logging in with the details we send you. The full illustrated steps are on the [official installation page](https://velora4k.com/how-to-install-iptv/). This page tells you which route fits your device.
 
 ### Before you begin
 
@@ -40,4 +40,4 @@ Your welcome email contains either an M3U link or an Xtream Codes login (server,
 
 ### Still stuck?
 
-Contact [Veora4K support](https://velora4k.com/iptv-support/) with your device model and the exact error message. Do not post screenshots that show your login.
+Contact [Velora4K support](https://velora4k.com/iptv-support/) with your device model and the exact error message. Do not post screenshots that show your login.

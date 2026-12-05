@@ -1,12 +1,12 @@
 ---
 description: >-
-  Veora4K prices from $29.99: 3, 6 and 12+2 month plans for 1, 2 or 3
+  Velora4K prices from $29.99: 3, 6 and 12+2 month plans for 1, 2 or 3
   connections, and what every plan includes.
 ---
 
-# Veora4K Pricing: Plans, Connections and What to Compare
+# Velora4K Pricing: Plans, Connections and What to Compare
 
-All Veora4K plans include the same channels and features. You only choose two things: how long, and how many screens at once.
+All Velora4K plans include the same channels and features. You only choose two things: how long, and how many screens at once.
 
 ### Price table
 

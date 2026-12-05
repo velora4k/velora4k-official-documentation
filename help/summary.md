@@ -1,12 +1,12 @@
 ---
-description: Table of contents of the Veora4K documentation.
+description: Table of contents of the Velora4K documentation.
 ---
 
 # SUMMARY
 
 ### Overview
 
-* Veora4K IPTV Official Guide: Pricing, Free Trial, Setup & Support
+* Velora4K IPTV Official Guide: Pricing, Free Trial, Setup & Support
 * Start Here: Official Domain and Support Routes
 
 ### Guides

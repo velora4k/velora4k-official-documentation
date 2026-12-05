@@ -1,12 +1,12 @@
 ---
-description: History of updates to the Veora4K documentation.
+description: History of updates to the Velora4K documentation.
 ---
 
 # Changelog
 
 ### December 2026
 
-* Published the Veora4K official guide and start-here page.
+* Published the Velora4K official guide and start-here page.
 * Added guides for domain checks, pricing, free trial, setup, devices, buffering, EPG, renewal, sports, players and account safety.
 * Added FAQ and support pages.
 

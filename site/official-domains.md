@@ -1,10 +1,10 @@
 ---
-description: The only official Veora4K domain and how to check it.
+description: The only official Velora4K domain and how to check it.
 ---
 
 # Official Domains
 
-The only official Veora4K website is [**velora4k.com**](https://velora4k.com/).
+The only official Velora4K website is [**velora4k.com**](https://velora4k.com/).
 
 | Route        | Official address                                                                      |
 | ------------ | ------------------------------------------------------------------------------------- |
@@ -16,4 +16,4 @@ The only official Veora4K website is [**velora4k.com**](https://velora4k.com/).
 | Support      | [velora4k.com/iptv-support](https://velora4k.com/iptv-support/)                       |
 | Guides       | [velora4k.com/iptv-guides-velora4k](https://velora4k.com/iptv-guides-velora4k/)       |
 
-Any other domain using the Veora4K or Velora4K name is not ours. Report it to [support](https://velora4k.com/iptv-support/).
+Any other domain using the Velora4K name is not ours. Report it to [support](https://velora4k.com/iptv-support/).

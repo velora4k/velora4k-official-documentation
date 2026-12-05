@@ -1,12 +1,12 @@
 ---
-description: How to reach Veora4K support and what to include in your message.
+description: How to reach Velora4K support and what to include in your message.
 ---
 
 # Support
 
 ### Contact
 
-Use the official [Veora4K support page](https://velora4k.com/iptv-support/).
+Use the official [Velora4K support page](https://velora4k.com/iptv-support/).
 
 ### Include this in your message
 
@@ -18,4 +18,4 @@ Use the official [Veora4K support page](https://velora4k.com/iptv-support/).
 
 * Your password or playlist link in any public place
 
-Most answers are already in the [Veora4K guides](https://velora4k.com/iptv-guides-velora4k/).
+Most answers are already in the [Velora4K guides](https://velora4k.com/iptv-guides-velora4k/).

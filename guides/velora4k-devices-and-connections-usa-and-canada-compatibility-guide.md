@@ -1,10 +1,10 @@
 ---
 description: >-
-  Which devices work with Veora4K, how simultaneous connections work, and what
+  Which devices work with Velora4K, how simultaneous connections work, and what
   to check for USA and Canada viewers.
 ---
 
-# Veora4K Devices & Connections: USA and Canada Compatibility Guide
+# Velora4K Devices & Connections: USA and Canada Compatibility Guide
 
 Before choosing a plan, check two things: that your device can run a supported player, and that the plan covers the number of screens you need at once.
 
@@ -22,11 +22,11 @@ Amazon publishes the differences between Fire TV operating system versions in it
 
 ### Simultaneous connections
 
-Each connection allows one stream at a time. If a second screen starts while the first is playing, one will stop. Count the screens your household uses at the same moment, then compare with the [Veora4K plans](https://velora4k.com/iptv-subscription-plans/).
+Each connection allows one stream at a time. If a second screen starts while the first is playing, one will stop. Count the screens your household uses at the same moment, then compare with the [Velora4K plans](https://velora4k.com/iptv-subscription-plans/).
 
 ### USA and Canada
 
-Veora4K's free trial page is aimed at [US viewers](https://velora4k.com/usa-free-trial-iptv/). Canadian customers use the same setup steps. Local channel availability can vary, so test your must-have channels during the trial.
+Velora4K's free trial page is aimed at [US viewers](https://velora4k.com/usa-free-trial-iptv/). Canadian customers use the same setup steps. Local channel availability can vary, so test your must-have channels during the trial.
 
 ### VPN use
 

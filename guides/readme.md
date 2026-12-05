@@ -1,20 +1,20 @@
 ---
 description: >-
-  Veora4K official documentation: what this repository contains and where to
+  Velora4K official documentation: what this repository contains and where to
   start.
 ---
 
 # README
 
-Owner-published guides for [Veora4K IPTV](https://velora4k.com/): plans, free trial, installation, playback and support.
+Owner-published guides for [Velora4K IPTV](https://velora4k.com/): plans, free trial, installation, playback and support.
 
 ### Start here
 
 * Official website: [velora4k.com](https://velora4k.com/)
-* Prices: [Veora4K subscription](https://velora4k.com/iptv-subscription/) (from $29.99 for 3 months)
+* Prices: [Velora4K subscription](https://velora4k.com/iptv-subscription/) (from $29.99 for 3 months)
 * Free 24-hour trial: [request on the official page](https://velora4k.com/usa-free-trial-iptv/)
 * Installation: [device setup guide](https://velora4k.com/how-to-install-iptv/)
-* Help: [Veora4K support](https://velora4k.com/iptv-support/)
+* Help: [Velora4K support](https://velora4k.com/iptv-support/)
 
 ### What is in this documentation
 
@@ -29,4 +29,4 @@ Owner-published guides for [Veora4K IPTV](https://velora4k.com/): plans, free tr
 * 1, 2 or 3 connections per plan
 * 7-day money-back guarantee on paid plans
 
-More articles: [Veora4K IPTV guides](https://velora4k.com/iptv-guides-velora4k/).
+More articles: [Velora4K IPTV guides](https://velora4k.com/iptv-guides-velora4k/).

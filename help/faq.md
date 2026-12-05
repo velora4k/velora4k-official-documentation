@@ -1,16 +1,16 @@
 ---
 description: >-
-  Answers to the questions Veora4K customers ask most often: price, trial,
+  Answers to the questions Velora4K customers ask most often: price, trial,
   refunds, devices and support.
 ---
 
 # FAQ
 
-### What is Veora4K?
+### What is Velora4K?
 
 An IPTV subscription with 25,000+ live channels and 150,000+ movies and series, available at [velora4k.com](https://velora4k.com/).
 
-### Is Velora4K the same as Veora4K?
+### Is Velora 4K the same as Velora4K?
 
 Yes. Both names refer to the same service and the same website.
 

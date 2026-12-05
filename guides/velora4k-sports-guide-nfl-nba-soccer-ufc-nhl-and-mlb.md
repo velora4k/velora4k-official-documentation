@@ -1,12 +1,12 @@
 ---
 description: >-
-  Where to find each league on Veora4K and how to get a stable stream on big
+  Where to find each league on Velora4K and how to get a stable stream on big
   match days.
 ---
 
-# Veora4K Sports Guide: NFL, NBA, Soccer, UFC, NHL and MLB
+# Velora4K Sports Guide: NFL, NBA, Soccer, UFC, NHL and MLB
 
-Live sport is the main reason people choose Veora4K. Match days also put the most load on any service, so a little preparation helps.
+Live sport is the main reason people choose Velora4K. Match days also put the most load on any service, so a little preparation helps.
 
 ### Leagues and events
 

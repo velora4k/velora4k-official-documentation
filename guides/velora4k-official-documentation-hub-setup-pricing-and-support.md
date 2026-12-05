@@ -1,12 +1,12 @@
 ---
 description: >-
-  Index of every Veora4K guide in this documentation: domains, plans, trial,
+  Index of every Velora4K guide in this documentation: domains, plans, trial,
   devices, playback, EPG, renewal, sport and players.
 ---
 
-# Veora4K Official Documentation Hub: Setup, Pricing & Support
+# Velora4K Official Documentation Hub: Setup, Pricing & Support
 
-This section collects the detailed Veora4K guides. Each one covers a single job, links to the matching page on [velora4k.com](https://velora4k.com/) and tells you what to check before you act.
+This section collects the detailed Velora4K guides. Each one covers a single job, links to the matching page on [velora4k.com](https://velora4k.com/) and tells you what to check before you act.
 
 ### Guides in this section
 
@@ -24,6 +24,6 @@ This section collects the detailed Veora4K guides. Each one covers a single job,
 
 ### Quick links
 
-[Veora4K home](https://velora4k.com/) · [Prices](https://velora4k.com/iptv-subscription/) · [Free trial](https://velora4k.com/usa-free-trial-iptv/) · [Install](https://velora4k.com/how-to-install-iptv/) · [Support](https://velora4k.com/iptv-support/)
+[Velora4K home](https://velora4k.com/) · [Prices](https://velora4k.com/iptv-subscription/) · [Free trial](https://velora4k.com/usa-free-trial-iptv/) · [Install](https://velora4k.com/how-to-install-iptv/) · [Support](https://velora4k.com/iptv-support/)
 
 Information on velora4k.com is updated more often than this documentation. When the two disagree, the website is right.

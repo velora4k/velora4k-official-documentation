@@ -1,5 +1,5 @@
 ---
-description: Checklist used before publishing changes to the Veora4K documentation.
+description: Checklist used before publishing changes to the Velora4K documentation.
 ---
 
 # Pull Request Template
