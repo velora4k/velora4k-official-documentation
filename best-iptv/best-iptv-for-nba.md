@@ -23,7 +23,7 @@ This guide from the [Velora4K](https://velora4k.com/) team compares 7 options fo
 * The 7 best IPTV for NBA services
 * Frequently asked questions
 
-### How NBA games are shown in 2026-27
+## How NBA games are shown in 2026-27
 
 Since the 2025-26 season, national NBA games in the US are split between ESPN/ABC, NBC/Peacock and Amazon Prime Video, while local games air on regional sports networks or team streaming apps. NBA League Pass covers out-of-market games, with blackouts for local and national broadcasts. That split is why many fans end up paying for several apps at once.
 
@@ -35,7 +35,7 @@ Since the 2025-26 season, national NBA games in the US are split between ESPN/AB
 
 A live TV service such as YouTube TV ($89.99 a month, per Google's [pricing help page](https://support.google.com/youtubetv/answer/9285852)) covers part of this. When you look for the best IPTV for NBA, check during the trial that the games you care about appear in the guide. We make no claims about specific league or channel rights for the IPTV services below.
 
-### What the best IPTV for NBA needs
+## What the best IPTV for NBA needs
 
 | Need                 | Why it matters for basketball          | How to test                       |
 | -------------------- | -------------------------------------- | --------------------------------- |
@@ -47,7 +47,7 @@ A live TV service such as YouTube TV ($89.99 a month, per Google's [pricing help
 
 Install steps are on the [Velora4K install page](https://velora4k.com/how-to-install-iptv/). Our [Velora4K sports guide](https://velora4k.gitbook.io/velora4k-official-documentation/guides/velora4k-sports-guide-nfl-nba-soccer-ufc-nhl-and-mlb) covers the NBA alongside other leagues, and the Velora4K blog has a full post on the [best IPTV for NBA games](https://velora4k.com/best-iptv-for-nba/).
 
-#### NBA season dates to plan your plan
+### NBA season dates to plan your plan
 
 | Period               | Months                    | Tip                                      |
 | -------------------- | ------------------------- | ---------------------------------------- |
@@ -58,11 +58,11 @@ Install steps are on the [Velora4K install page](https://velora4k.com/how-to-ins
 
 Velora4K's 6-month plan is $45.99 and the 3-month plan is $29.99 for one screen. If you buy at the start of the season, the 12-month plan ($69.99 for 14 months) also covers the next season's opening weeks.
 
-#### Home setup for game nights
+### Home setup for game nights
 
 The FCC lists 25 Mbps for 4K and 5-8 Mbps for HD in its [broadband speed guide](https://www.fcc.gov/consumers/guides/broadband-speed-guide). For basketball, a wired connection on the main TV and FHD on secondary screens is a safe mix.
 
-### The 7 best IPTV for NBA services
+## The 7 best IPTV for NBA services
 
 Velora4K is ours; RobotIPTV, Zorba IPTV, KemoIPTV and MomIPTV are services we link to. YouTube TV and Sling TV are licensed services included for official national coverage and price.
 
@@ -76,7 +76,7 @@ Velora4K is ours; RobotIPTV, Zorba IPTV, KemoIPTV and MomIPTV are services we li
 | [YouTube TV](https://tv.youtube.com/)                           | $89.99 / month    | Offer varies                  | Smart TVs, streaming sticks, phones, browsers                         | Licensed national games, DVR  |
 | [Sling TV](https://www.sling.com/)                              | $45.99 / month    | No free trial (per Sling FAQ) | Smart TVs, streaming sticks, phones, browsers                         | Cheapest licensed sports base |
 
-#### 1. Velora4K
+### 1. Velora4K
 
 Velora4K is our own service. Every plan carries the same features, and the price only changes with the number of connections (1, 2 or 3) and the plan length (3, 6 or 12 months + 2 free). The 3-month plan for one screen is $29.99, the 6-month plan is $45.99 and the 12-month plan is $69.99 for 14 months in total. For NBA nights, 4K streams with Anti-Freeze 9.8 and 4-day catch-up cover late West Coast games.
 
@@ -103,7 +103,7 @@ Velora4K is our own service. Every plan carries the same features, and the price
 
 [Check Velora4K →](https://velora4k.com/iptv-subscription/)
 
-#### 2. RobotIPTV
+### 2. RobotIPTV
 
 RobotIPTV targets US households and matches the $29.99 entry price. Two- and three-connection plans are a little cheaper than ours on the 3-month length, and the site also sells a $5 premium trial for a longer test. It is the cheapest short plan if two people watch two games at once.
 
@@ -129,7 +129,7 @@ RobotIPTV targets US households and matches the $29.99 entry price. Two- and thr
 
 [Check RobotIPTV →](https://robotiptv.com/best-iptv-usa/#sp-pricing)
 
-#### 3. Zorba IPTV
+### 3. Zorba IPTV
 
 Zorba IPTV sells one-time plans of 3, 6 and 12 months (+2 free), plus a 5-connection family pack. Its pricing page lists 26,000+ live channels from 115+ countries and a 7-day catch-up window. Its 7-day catch-up helps fans who watch late games the next day.
 
@@ -155,7 +155,7 @@ Zorba IPTV sells one-time plans of 3, 6 and 12 months (+2 free), plus a 5-connec
 
 [Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
 
-#### 4. KemoIPTV
+### 4. KemoIPTV
 
 KemoIPTV has the longest free trial in this list at 36 hours. Plans run 3, 6 and 12 months (+2 free) and nothing renews automatically. Its 36-hour test can cover two separate NBA nights.
 
@@ -181,7 +181,7 @@ KemoIPTV has the longest free trial in this list at 36 hours. Plans run 3, 6 and
 
 [Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
 
-#### 5. MomIPTV
+### 5. MomIPTV
 
 MomIPTV is the only service here with a 1-month plan, which makes it the cheapest way to pay for a single month. Its catalog is smaller than the others, but the refund window is long. Its page lists the NBA among its sports, and the 1-month plan fits a playoff month.
 
@@ -207,7 +207,7 @@ MomIPTV is the only service here with a 1-month plan, which makes it the cheapes
 
 [Check MomIPTV →](https://momiptvv.shop/pricing/)
 
-#### 6. YouTube TV
+### 6. YouTube TV
 
 YouTube TV is a licensed live TV service. Its Base Plan went from $82.99 to $89.99 a month for new members on December 3, 2026, and it includes unlimited DVR and up to 6 household accounts. It carries the main national broadcasters on its Base Plan, with unlimited DVR for late games.
 
@@ -233,7 +233,7 @@ YouTube TV is a licensed live TV service. Its Base Plan went from $82.99 to $89.
 
 [Check YouTube TV →](https://tv.youtube.com/)
 
-#### 7. Sling TV
+### 7. Sling TV
 
 Sling TV is the cheapest licensed live TV package in the US. Orange and Blue each cost $45.99 a month and the combined plan costs $60.99, with local channel fees in some areas. Its Orange plan is the low-cost licensed starting point for sports channels.
 
@@ -259,7 +259,7 @@ Sling TV is the cheapest licensed live TV package in the US. Orange and Blue eac
 
 [Check Sling TV →](https://www.sling.com/)
 
-### Game-night test plan
+## Game-night test plan
 
 1. Start the [free trial](https://velora4k.com/usa-free-trial-iptv/) on the afternoon of a busy NBA night.
 2. Find two games in the guide 15 minutes before tip-off.
@@ -267,28 +267,28 @@ Sling TV is the cheapest licensed live TV package in the US. Orange and Blue eac
 4. Switch between the two games five times.
 5. The next morning, replay the late game with catch-up.
 
-### Frequently asked questions
+## Frequently asked questions
 
-#### What is the best IPTV for NBA in 2026-27?
+### What is the best IPTV for NBA in 2026-27?
 
 For most fans, Velora4K is our pick: 4K streams, Anti-Freeze 9.8, EPG and 4-day catch-up, from $29.99 for 3 months, with a 24-hour free trial you can run on a real game night. RobotIPTV is the best value for two screens, and Zorba IPTV gives 7 days of catch-up. For licensed national games, YouTube TV is the main option at $89.99 a month.
 
-#### Can I watch every NBA game with one service?
+### Can I watch every NBA game with one service?
 
 Officially, no single service carries every game: national games are split between ESPN/ABC, NBC/Peacock and Prime Video, local games sit on regional networks, and League Pass covers out-of-market games with blackouts. That is why fans compare options. With any IPTV service, check in the guide during the trial that the games you follow actually appear before you pay.
 
-#### Which plan length fits the NBA season?
+### Which plan length fits the NBA season?
 
 The regular season runs from late October to mid-April, and the playoffs run to June. A 6-month plan ($45.99 with Velora4K) covers most of the regular season; a 3-month plan ($29.99) fits the playoffs; a 12-month plan ($69.99 for 14 months) covers a whole season plus the start of the next. Start with the trial, then a short plan if you are unsure.
 
-#### How do I watch late West Coast games?
+### How do I watch late West Coast games?
 
 Use catch-up. Velora4K keeps 4 days of catch-up and Zorba IPTV 7 days on supported channels, so a 10:30 pm ET tip-off can be watched the next morning. In TiviMate or IBO Player, open the channel in the guide, go back to the game's time slot and press play. Avoid scores on your phone before you watch.
 
-#### What internet speed do I need for NBA in 4K?
+### What internet speed do I need for NBA in 4K?
 
 The FCC lists 25 Mbps for one 4K stream. For basketball, plan about 25 Mbps for the main 4K TV and 10 Mbps for each extra HD screen. Use Ethernet or 5 GHz Wi-Fi, and pause big downloads during games. If the picture still stutters at tip-off only, switch to FHD for the busiest minutes.
 
-### Final verdict
+## Final verdict
 
 The best IPTV for NBA is the one that holds a fast break at 8 pm ET and lets you replay the late game the next morning. Test that on a real game night. Velora4K gives you 24 free hours, 4K, catch-up and plans from $29.99 with a 7-day refund. See the [plans](https://velora4k.com/iptv-subscription/), start the [free trial](https://velora4k.com/usa-free-trial-iptv/), or open the [Velora4K documentation hub](https://velora4k.gitbook.io/velora4k-official-documentation/guides/velora4k-official-documentation-hub-setup-pricing-and-support).
