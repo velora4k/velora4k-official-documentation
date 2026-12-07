@@ -1,7 +1,7 @@
 ---
 description: >-
-  IPTV vs cable in 2027: real monthly costs, channels, equipment, contracts and
-  picture quality compared, with YouTube TV and Sling as a middle path.
+  IPTV vs cable in 2027: real monthly costs, equipment, contracts and channels
+  compared, with YouTube TV and Sling as a middle path. Try a free trial first.
 tagTitle: 'IPTV vs Cable: Real Monthly Costs Compared (2027 Guide)'
 cover: ../.gitbook/assets/iptv-vs-cable-cover.png
 coverY: 0

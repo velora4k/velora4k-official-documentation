@@ -1,7 +1,7 @@
 ---
 description: >-
-  IPTV not working today? Follow 9 proven fixes for black screens, login errors,
-  frozen channels and empty guides on Firestick, Smart TV and Smarters Pro.
+  IPTV not working today? Follow 9 proven fixes for login errors, black screens,
+  frozen channels and empty guides on Firestick and Smart TV. Get 24/7 help.
 tagTitle: 'How to Fix IPTV Not Working: 9 Proven Fixes (2027)'
 cover: ../.gitbook/assets/iptv-not-working-cover.png
 coverY: 0

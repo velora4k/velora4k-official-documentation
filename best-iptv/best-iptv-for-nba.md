@@ -1,7 +1,7 @@
 ---
 description: >-
-  Best IPTV for NBA in 2026-27: 7 services compared for live games, NBA Cup and
-  playoffs, with a game-night test plan. From $29.99, 24-hour free trial.
+  Best IPTV for NBA in 2026-27: 7 services compared for live games, the NBA Cup
+  and the playoffs, with a game-night test plan. Try our 24-hour free trial.
 tagTitle: 7 Best IPTV for NBA Options in 2027 (Live Games Compared)
 cover: ../.gitbook/assets/best-iptv-for-nba-cover.png
 coverY: 0

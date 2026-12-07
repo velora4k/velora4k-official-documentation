@@ -1,7 +1,7 @@
 ---
 description: >-
   IPTV for sports in 2027: 7 services compared for live NFL, NBA, soccer and UFC
-  nights, plus a match-day checklist. From $29.99, 24-hour free trial.
+  nights, plus a match-day checklist. Try our 24-hour free trial.
 tagTitle: 7 IPTV for Sports Options in 2027 (Best for Live Games)
 cover: ../.gitbook/assets/iptv-for-sports-cover.png
 coverY: 0

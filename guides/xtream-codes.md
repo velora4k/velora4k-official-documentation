@@ -1,7 +1,7 @@
 ---
 description: >-
-  Xtream Codes explained: what the login is, how it differs from M3U, and how to
-  add it in IBO Player, TiviMate or Smarters in 5 steps. Free 24h trial.
+  Xtream Codes explained: what the login is, how it differs from M3U and how to
+  add it in IBO Player, TiviMate or Smarters in 5 steps. Try our free trial.
 tagTitle: 'Xtream Codes Explained: Easy 5-Step Login Guide (2027)'
 cover: ../.gitbook/assets/xtream-codes-cover.png
 coverY: 0

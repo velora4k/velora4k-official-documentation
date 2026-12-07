@@ -1,7 +1,7 @@
 ---
 description: >-
-  IPTV buffering fixes for 2027: 8 proven steps for Firestick, Smart TV and
-  Android, from Wi-Fi and cache to VPN and player settings. Free 24h trial.
+  Fix IPTV buffering with 8 proven steps for Firestick, Smart TV and Android,
+  from Wi-Fi and cache to VPN and player settings. Try our 24-hour free trial.
 tagTitle: 'How to Fix IPTV Buffering: 8 Proven Fixes That Work (2027)'
 cover: ../.gitbook/assets/iptv-buffering-cover.png
 coverY: 0
