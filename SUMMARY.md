@@ -4,6 +4,15 @@
 * [Start Here: Official Domain and Support Routes](start-here-official-domain-and-support-routes.md)
 * [Pull Request Template](pull-request-template.md)
 
+## Best IPTV
+
+* [IPTV Subscription 2027: 7 Plans Compared, From $29.99](best-iptv/iptv-subscription.md)
+* [IPTV Free Trial 2027: 7 Real Trial Offers Compared, No Card](best-iptv/iptv-free-trial.md)
+* [Best IPTV USA 2027: 7 Services Compared, From $29.99](best-iptv/best-iptv-usa.md)
+* [Best IPTV for Firestick 2027: 7 Services Compared, From $29.99](best-iptv/best-iptv-for-firestick.md)
+* [IPTV for Sports 2027: 7 Best Services Compared, From $29.99](best-iptv/iptv-for-sports.md)
+* [Best IPTV for NBA 2027: 7 Services Compared for Live Games](best-iptv/best-iptv-for-nba.md)
+
 ## Guides
 
 * [Velora4K Official Documentation Hub: Setup, Pricing & Support](guides/velora4k-official-documentation-hub-setup-pricing-and-support.md)
@@ -18,6 +27,10 @@
 * [Velora4K Renewal Quick Checklist](guides/velora4k-renewal-quick-checklist.md)
 * [Velora4K Sports Guide: NFL, NBA, Soccer, UFC, NHL and MLB](guides/velora4k-sports-guide-nfl-nba-soccer-ufc-nhl-and-mlb.md)
 * [Velora4K Players: TiviMate, IPTV Smarters, M3U and Xtream Codes](guides/velora4k-players-tivimate-iptv-smarters-m3u-and-xtream-codes.md)
+* [Xtream Codes Explained 2027: How to Log In Fast in 5 Steps](guides/xtream-codes.md)
+* [IPTV Not Working? 9 Proven Fixes That Work in 2027](guides/iptv-not-working.md)
+* [IPTV Buffering 2027: 8 Proven Fixes for Smooth Streams](guides/iptv-buffering.md)
+* [IPTV vs Cable 2027: Real Monthly Costs and 6 Key Differences](guides/iptv-vs-cable.md)
 * [Account Safety](guides/account-safety.md)
 * [README](guides/readme.md)
 
