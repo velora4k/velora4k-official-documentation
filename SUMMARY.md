@@ -6,12 +6,12 @@
 
 ## Best IPTV
 
-* [IPTV Subscription 2027: 7 Plans Compared, From $29.99](best-iptv/iptv-subscription.md)
-* [IPTV Free Trial 2027: 7 Real Trial Offers Compared, No Card](best-iptv/iptv-free-trial.md)
-* [Best IPTV USA 2027: 7 Services Compared, From $29.99](best-iptv/best-iptv-usa.md)
-* [Best IPTV for Firestick 2027: 7 Services Compared, From $29.99](best-iptv/best-iptv-for-firestick.md)
-* [IPTV for Sports 2027: 7 Best Services Compared, From $29.99](best-iptv/iptv-for-sports.md)
-* [Best IPTV for NBA 2027: 7 Services Compared for Live Games](best-iptv/best-iptv-for-nba.md)
+* [7 IPTV Subscription Options for 2027: Plans, Connections and Free Trials](best-iptv/iptv-subscription.md)
+* [7 IPTV Free Trial Offers for 2027 and What to Test in 24 Hours](best-iptv/iptv-free-trial.md)
+* [7 Best IPTV USA Services for 2027: Channels, Devices and Plans](best-iptv/best-iptv-usa.md)
+* [7 Best IPTV for Firestick Services in 2027, With the Right Player App](best-iptv/best-iptv-for-firestick.md)
+* [7 IPTV for Sports Services for 2027 and a Match-Day Checklist](best-iptv/iptv-for-sports.md)
+* [7 Best IPTV for NBA Services for the 2026-27 Season](best-iptv/best-iptv-for-nba.md)
 
 ## Guides
 
@@ -27,10 +27,10 @@
 * [Velora4K Renewal Quick Checklist](guides/velora4k-renewal-quick-checklist.md)
 * [Velora4K Sports Guide: NFL, NBA, Soccer, UFC, NHL and MLB](guides/velora4k-sports-guide-nfl-nba-soccer-ufc-nhl-and-mlb.md)
 * [Velora4K Players: TiviMate, IPTV Smarters, M3U and Xtream Codes](guides/velora4k-players-tivimate-iptv-smarters-m3u-and-xtream-codes.md)
-* [Xtream Codes Explained 2027: How to Log In Fast in 5 Steps](guides/xtream-codes.md)
-* [IPTV Not Working? 9 Proven Fixes That Work in 2027](guides/iptv-not-working.md)
-* [IPTV Buffering 2027: 8 Proven Fixes for Smooth Streams](guides/iptv-buffering.md)
-* [IPTV vs Cable 2027: Real Monthly Costs and 6 Key Differences](guides/iptv-vs-cable.md)
+* [What Are Xtream Codes and How Do You Log In With Them?](guides/xtream-codes.md)
+* [IPTV Not Working? 9 Fixes to Try in Order](guides/iptv-not-working.md)
+* [IPTV Buffering: 8 Fixes for Smooth Streams at Home](guides/iptv-buffering.md)
+* [IPTV vs Cable TV in 2027: Costs, Contracts and 6 Key Differences](guides/iptv-vs-cable.md)
 * [Account Safety](guides/account-safety.md)
 * [README](guides/readme.md)
 

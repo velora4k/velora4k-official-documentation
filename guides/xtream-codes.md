@@ -2,11 +2,12 @@
 description: >-
   Xtream Codes explained: what the login is, how it differs from M3U, and how to
   add it in IBO Player, TiviMate or Smarters in 5 steps. Free 24h trial.
+tagTitle: 'Xtream Codes Explained: Easy 5-Step Login Guide (2027)'
 cover: ../.gitbook/assets/xtream-codes-cover.png
 coverY: 0
 ---
 
-# Xtream Codes Explained 2027: How to Log In Fast in 5 Steps
+# What Are Xtream Codes and How Do You Log In With Them?
 
 **Ownership and update disclosure:** Written by the Velora4K team; links point to velora4k.com, which we operate. Checked on December 7, 2026.
 
